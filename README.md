@@ -48,7 +48,9 @@ hotkeys in Settings › Shortcuts, and turn the microphone on in the menu (**Rec
 
 Then the report panel opens:
 
-1. **Mark it up** (screenshots): draw red boxes or arrows on the problem.
+1. **Mark it up** (screenshots): drag on the screenshot to draw red boxes or arrows on the problem.
+   To get closer to a detail, zoom with a trackpad pinch, `⌘+` / `⌘-` (`⌘0` fits it again) or the
+   magnifier buttons, and scroll with two fingers while zoomed.
 2. **Write the note.** The first line becomes the title, so make it a short summary. Add the
    details below it.
 3. Pick **Bug** or **Feature** (`⌘1` / `⌘2`).
