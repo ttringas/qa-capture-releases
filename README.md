@@ -57,7 +57,11 @@ Then the report panel opens:
 3. Pick **Bug** or **Feature** (`⌘1` / `⌘2`).
 4. **Check where it goes.** The line at the top shows the project and environment it detected
    from the page you were on (for example "Topo · Staging"). If it's wrong, click it and choose
-   the right project and environment. You can also fix the page URL.
+   the right project and environment. You can also fix the page URL. Topo demo sites (for example
+   `hexrockdemo.topoclimb.com`) are detected as **Topo · Demo sites**. When there's no web address
+   to go by (iPhone Mirroring, other apps), the line turns orange with "Guessed, please check": it
+   shows where your last report went, so pick **Demo sites** there when you're testing a demo on
+   the phone. The next phone capture remembers it.
 5. Click **Send** (`⌘↩`). **Discard** throws the capture away.
 
 A small message confirms when it's sent. If you're offline, it waits and sends later by itself.
