@@ -20,8 +20,8 @@ or a feature request, with the page you were on attached.
   QA Capture may control Google Chrome. Click **Allow**. This is how the report knows which page
   you were on. If you said no, you can turn it on later in System Settings › Privacy & Security ›
   Automation.
-- **Microphone** (optional). Only needed if you want to talk over a recording. macOS asks the
-  first time you record with the microphone on.
+- **Microphone**. Recordings include your voice so you can talk through the bug. macOS asks the
+  first time you record. Click **Allow**.
 
 ## 3. Sign in
 
@@ -44,7 +44,12 @@ From any app, use the hotkeys or the ladybug menu:
 | `⌃⌥⌘R` | Start recording (click a window or drag a region). Press again, or click the Stop pill, to stop |
 
 Press `Esc` to cancel a capture. Recordings stop by themselves after 10 minutes. You can change the
-hotkeys in Settings › Shortcuts, and turn the microphone on in the menu (**Record microphone**).
+hotkeys in Settings › Shortcuts.
+
+Recordings include sound from your microphone. **Automatic** uses the input chosen in System
+Settings › Sound. To always use a particular microphone, or none, pick it in Settings › Capture.
+To use a different one for just the next recording, pick it in the ladybug menu › **Microphone**.
+The Stop pill shows which microphone is recording.
 
 Then the report panel opens:
 
