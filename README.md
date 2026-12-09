@@ -41,15 +41,19 @@ From any app, use the hotkeys or the ladybug menu:
 | --- | --- |
 | `⌃⌥⌘S` | Screenshot a region: drag a box |
 | `⌃⌥⌘W` | Screenshot a window: hover a window and click it |
-| `⌃⌥⌘R` | Start recording (click a window or drag a region). Press again, or click the Stop pill, to stop |
+| `⌃⌥⌘R` | Record video: click a window, drag a region or press Return for the whole screen. After a 3 second countdown (click it to start right away) it records. Press again, or click **Finish** on the pill, to finish |
 
-Press `Esc` to cancel a capture. Recordings stop by themselves after 10 minutes. You can change the
-hotkeys in Settings › Shortcuts.
+Press `Esc` to cancel a capture. The pill can also pause the recording or throw it away. Recordings
+finish by themselves after an hour. You can change the hotkeys in Settings › Shortcuts.
 
 Recordings include sound from your microphone. **Automatic** uses the input chosen in System
 Settings › Sound. To always use a particular microphone, or none, pick it in Settings › Capture.
-To use a different one for just the next recording, pick it in the ladybug menu › **Microphone**.
-The Stop pill shows which microphone is recording.
+To use a different one for just the next recording, pick it in the ladybug menu › **Record with**,
+which also turns on a camera bubble or your computer's sound. The pill shows whether the
+microphone is recording.
+
+After a recording you can watch it and **Trim** it before sending. Long recordings are made smaller
+before they are sent, so the panel may show "Compressing the video" for a minute.
 
 Then the report panel opens:
 
