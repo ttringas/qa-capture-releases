@@ -41,19 +41,20 @@ From any app, use the hotkeys or the ladybug menu:
 | --- | --- |
 | `⌃⌥⌘S` | Screenshot a region: drag a box |
 | `⌃⌥⌘W` | Screenshot a window: hover a window and click it |
-| `⌃⌥⌘R` | Record video: click a window, drag a region or press Return for the whole screen. After a 3 second countdown (click it to start right away) it records. Press again, or click **Finish** on the pill, to finish |
+| `⌃⌥⌘R` | Record video: click a window, drag a region or press Return for the whole screen. After a 3 second countdown (click it to start right away) it records. Press again, or click **Finish** on the floating panel, to finish |
 
-Press `Esc` to cancel a capture. The pill can also pause the recording or throw it away. Recordings
+Press `Esc` to cancel a capture. Drag the panel from the upper right to move it. You can also pause or discard the recording there. Recordings
 finish by themselves after an hour. You can change the hotkeys in Settings › Shortcuts.
 
 Recordings include sound from your microphone. **Automatic** uses the input chosen in System
 Settings › Sound. To always use a particular microphone, or none, pick it in Settings › Capture.
 To use a different one for just the next recording, pick it in the ladybug menu › **Record with**,
-which also turns on a camera bubble or your computer's sound. The pill shows whether the
+which also turns on a camera bubble or your computer's sound. The panel shows whether the
 microphone is recording.
 
-After a recording you can watch it and **Trim** it before sending. Long recordings are made smaller
-before they are sent, so the panel may show "Compressing the video" for a minute.
+After a recording you can watch it and **Trim** it before sending. QA Capture skips compression
+when the recording already fits the size budget and needs no trimming or audio mixing.
+Otherwise the panel shows compression progress before upload.
 
 Then the report panel opens:
 
