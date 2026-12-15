@@ -31,11 +31,17 @@ Open the ladybug menu › **Settings…** › **Accounts** (or use the setup win
   2FA), then click **Allow**.
 - **BK UP**: click **Sign in…**. Log in with your BK UP staff login, then click **Allow**.
 
-Back in QA Capture, each project shows "Signed in as" your name.
+Back in QA Capture, check the logo, account name and server for each project. A green check means it is connected.
 
 ## 4. Take a screenshot or a recording
 
-From any app, use the hotkeys or the ladybug menu:
+From the ladybug menu, choose **Screenshot** or **Record Video**.
+
+- **Full Screen** captures the selected display. Check the display name before clicking **Go**.
+- **Select** opens the picker after you click **Go**. Hover over a window and click it, drag a box around an area, or press Return for the whole display under the pointer.
+- For a video, check the microphone, computer sound and optional camera bubble before you start.
+
+The keyboard shortcuts go straight to the picker:
 
 | Hotkey | Does |
 | --- | --- |
@@ -48,8 +54,7 @@ finish by themselves after an hour. You can change the hotkeys in Settings › S
 
 Recordings include sound from your microphone. **Automatic** uses the input chosen in System
 Settings › Sound. To always use a particular microphone, or none, pick it in Settings › Capture.
-To use a different one for just the next recording, pick it in the ladybug menu › **Record with**,
-which also turns on a camera bubble or your computer's sound. The panel shows whether the
+To use a different one for just the next recording, pick it in **Record Video** before clicking **Go**. The panel shows whether the
 microphone is recording.
 
 After a recording you can watch it and **Trim** it before sending. QA Capture skips compression
@@ -79,14 +84,18 @@ A small message confirms when it's sent. If you're offline, it waits and sends l
 ## 5. iPhone Mirroring
 
 1. Open **iPhone Mirroring** on your Mac and unlock your phone.
-2. Use **Screenshot window** (`⌃⌥⌘W`) or record (`⌃⌥⌘R`) and click the iPhone window.
+2. Use the window shortcut (`⌃⌥⌘W`) or record (`⌃⌥⌘R`) and click the iPhone window.
 3. There's no page URL for the phone, so the report goes to the **last project you used**, with
    the **iOS** environment. Check the line at the top and pick Topo or BK UP and the right
    environment if needed.
 
 ## 6. History
 
-The ladybug menu › **History…** lists everything you've captured:
+Open **History** in the ladybug menu. Choose **Videos** to see recordings or **Screenshots** for still images. Select a recording to play it. Choose **Download** to save a copy in Downloads.
+
+For accounts with screencasts enabled, **Videos** includes both QA videos and screencasts. Use **Screencasts** to see only shared videos and their upload status. You can open the page or copy its link. New screencasts keep a local copy after upload. Removing just that copy frees space and leaves the shared page intact. Older videos without a local file may only be available on their share page.
+
+For QA reports:
 
 - **Status**: Filed, Queued, Uploading, Needs sign-in, Failed, or Draft.
 - **FB links**: a filed report shows its reference (like FB-123). Click it to open the report in
@@ -110,5 +119,6 @@ the recording and the note). Settings › Capture › **Open folder** takes you 
 
 ## 9. Updates
 
-The ladybug menu › **Check for updates** tells you if there's a newer version and opens the
-download. Install it the same way: drag it to Applications and replace the old one.
+Starting with 1.4.0, QA Capture checks for updates on launch and every six hours while running from Applications. It downloads and verifies new versions in the background. Once you close the app's windows and any captures or uploads finish, QA Capture updates in place and reopens. You can also choose **Settings › App options › Check for updates** to check immediately.
+
+If your Mac requires an administrator to change apps in Applications, ask them to install the latest release. Older versions need one last manual install to enable automatic updates.
