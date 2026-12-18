@@ -57,6 +57,8 @@ Settings › Sound. To always use a particular microphone, or none, pick it in S
 To use a different one for just the next recording, pick it in **Record Video** before clicking **Go**. The panel shows whether the
 microphone is recording.
 
+Choose **Save to Downloads** beside Trim to save a local MP4 without uploading. It respects the selected trim and keeps the review open.
+
 After a recording you can watch it and **Trim** it before sending. QA Capture skips compression
 when the recording already fits the size budget and needs no trimming or audio mixing.
 For larger QA videos, the app prepares a smaller copy while you record and adds the original audio when the review window opens. If more compression is needed, it starts locally while you review the recording. Changing the trim or file size limit can restart preparation. Upload starts only after you click Send. Public screencasts still use the original recording.
