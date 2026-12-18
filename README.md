@@ -59,7 +59,7 @@ microphone is recording.
 
 After a recording you can watch it and **Trim** it before sending. QA Capture skips compression
 when the recording already fits the size budget and needs no trimming or audio mixing.
-For larger QA videos, the app prepares a smaller copy while you record and adds the original audio when you send. You may still see compression after a pause or trim, when mixing microphone and computer sound, or if the live copy is unavailable or too large. Public screencasts still use the original recording.
+For larger QA videos, the app prepares a smaller copy while you record and adds the original audio when the review window opens. If more compression is needed, it starts locally while you review the recording. Changing the trim or file size limit can restart preparation. Upload starts only after you click Send. Public screencasts still use the original recording.
 
 Then the report panel opens:
 
