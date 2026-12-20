@@ -57,7 +57,7 @@ Settings › Sound. To always use a particular microphone, or none, pick it in S
 To use a different one for just the next recording, pick it in **Record Video** before clicking **Go**. The panel shows whether the
 microphone is recording.
 
-Choose **Save to Downloads** beside Trim to save a local MP4 without uploading. It respects the selected trim and keeps the review open.
+Choose **Save to Downloads** beside Trim to save a local MP4 without uploading. It respects the selected trim and keeps the review open. From **Saved to Downloads**, reveal the file in Finder or save another copy. Choose **Done** to close with a local draft and no upload. If QA drafts are unavailable, **Done** keeps the original in Movies.
 
 After a recording you can watch it and **Trim** it before sending. QA Capture skips compression
 when the recording already fits the size budget and needs no trimming or audio mixing.
