@@ -57,11 +57,13 @@ Settings › Sound. To always use a particular microphone, or none, pick it in S
 To use a different one for just the next recording, pick it in **Record Video** before clicking **Go**. The panel shows whether the
 microphone is recording.
 
-Choose **Save to Downloads** beside Trim to save a local MP4 without uploading. It respects the selected trim and keeps the review open. From **Saved to Downloads**, reveal the file in Finder or save another copy. Choose **Done** to close with a local draft and no upload. If QA drafts are unavailable, **Done** keeps the original in Movies.
+Choose **Save to Downloads** beside Trim to save a local MP4 without uploading. It respects the selected trim and keeps the review open. From **Saved to Downloads**, reveal the file in Finder or save another copy. Choose **Done** to close without uploading. History keeps the note, a picture and a link to the file in Downloads, not a second copy of the video.
 
 After a recording you can watch it and **Trim** it before sending. QA Capture skips compression
 when the recording already fits the size budget and needs no trimming or audio mixing.
 For larger QA videos, the app prepares a smaller copy while you record and adds the original audio when the review window opens. If more compression is needed, it starts locally while you review the recording. Changing the trim or file size limit can restart preparation. Upload starts only after you click Send. Public screencasts still use the original recording.
+
+**Send to T3** appears when T3 Code is installed. Pick the thread (the best match is suggested), add a note if you like, and click **Send & Close** (`⌘↩`). A small copy of the video goes to `~/.local/share/qa-reviews` and the thread gets a message saying where it is. **Save & Copy** does the same but puts the message on the clipboard for you to paste. To also list threads on another Mac, enter its SSH host alias in Settings › Advanced › **Remote T3 host**.
 
 Then the report panel opens:
 
@@ -97,6 +99,8 @@ Open **History** in the ladybug menu. Choose **Videos** to see recordings or **S
 
 For accounts with screencasts enabled, **Videos** includes both QA videos and screencasts. Use **Screencasts** to see only shared videos and their upload status. You can open the page or copy its link. New screencasts keep a local copy after upload. Removing just that copy frees space and leaves the shared page intact. Older videos without a local file may only be available on their share page.
 
+Recordings handed to an agent show **Unprocessed** until the agent has written the feedback down and removed the video. **Copy prompt** copies the message again. **Mark cleaned** deletes the video and keeps any transcript. Videos in the QA reviews folder are removed after 14 days.
+
 For QA reports:
 
 - **Status**: Filed, Queued, Uploading, Needs sign-in, Failed, or Draft.
@@ -116,7 +120,8 @@ For QA reports:
 
 Every report stays on your Mac as well, in
 `~/Library/Application Support/QA Capture/reports` (one folder per report with the screenshot,
-the recording and the note). Settings › Capture › **Open folder** takes you there, and History ›
+the recording and the note). Once a project confirms it received a video, the copy on your Mac is removed and the
+picture stays. Settings › Capture › **Open folder** takes you there, and History ›
 **Show in Finder** opens one report's folder.
 
 ## 9. Updates
