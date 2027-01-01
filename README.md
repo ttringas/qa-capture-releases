@@ -57,15 +57,21 @@ Settings › Sound. To always use a particular microphone, or none, pick it in S
 To use a different one for just the next recording, pick it in **Record Video** before clicking **Go**. The panel shows whether the
 microphone is recording.
 
-Choose **Save to Downloads** beside Trim to save a local MP4 without uploading. It respects the selected trim and keeps the review open. From **Saved to Downloads**, reveal the file in Finder or save another copy. Choose **Done** to close without uploading. History keeps the note, a picture and a link to the file in Downloads, not a second copy of the video.
+After a recording, the New recording window asks where it should go. Pick a card, then press its button (`⌘↩`). The window closes at once and the work finishes in the background; History has the recording if anything goes wrong.
+
+- **Feedback queue** files it with the app's team, with a Bug or Feature label, a note and the page address.
+- **Public link** (Topo accounts that have it) uploads it and copies a link. Set a title, what it is for, and a thumbnail from the current frame.
+- **This Mac** saves an MP4 in Downloads and uploads nothing. History links to that file, so there is no second copy.
+
+Tick **Keep a copy in Downloads** to also save an MP4 there. Each app remembers the card you used last. Closing the window without sending keeps the recording as a draft in History; **Discard…** throws it away.
 
 After a recording you can watch it and **Trim** it before sending. QA Capture skips compression
 when the recording already fits the size budget and needs no trimming or audio mixing.
-For larger QA videos, the app prepares a smaller copy while you record and adds the original audio when the review window opens. If more compression is needed, it starts locally while you review the recording. Changing the trim or file size limit can restart preparation. Upload starts only after you click Send. Public screencasts still use the original recording.
+For larger QA videos, the app prepares a smaller copy while you record and adds the original audio when the review window opens. If more compression is needed, it starts locally while you review the recording. Changing the trim or file size limit can restart preparation. Upload to an app starts only after you press the button. Public links still use the original recording.
 
-**Send to T3** appears when T3 Code is installed. Pick the thread (the best match is suggested), add a note if you like, and click **Send & Close** (`⌘↩`). A small copy of the video goes to `~/.local/share/qa-reviews` and the thread gets a message saying where it is. **Save & Copy** does the same but puts the message on the clipboard for you to paste. To also list threads on another Mac, enter its SSH host alias in Settings › Advanced › **Remote T3 host**.
+**Coding agent** appears only on a Mac signed in to Bridge. One searchable list has the best matches, your open T3 threads (when T3 Code is installed), each project's own agent, and **Copy prompt for any chat**. Threads get a message saying where the video is; a small copy goes to `~/.local/share/qa-reviews`. To also list threads on another Mac, enter its SSH host alias in Settings › Advanced › **Remote T3 host**. Recordings are then copied to that Mac while you review them, so sending is quick. A copy you don't use is removed.
 
-Then the report panel opens:
+After a screenshot, the report panel opens:
 
 1. **Mark it up** (screenshots): drag on the screenshot to draw red boxes or arrows on the problem.
    `⌘Z` undoes the last mark and `⇧⌘Z` redoes it (`⌃Z` works too), as do the arrow buttons. To get
